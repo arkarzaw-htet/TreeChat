@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: tree-chat-api
+
+  ai:
+    google:
+      genai:
+        api-key: ${GEMINI_API_KEY}
+        chat:
+          options:
+            model: gemini-3.6-flash
+            temperature: 0.7
+
+server:
+  port: ${SERVER_PORT:8080}
+
+app:
+  cors-origin: ${CORS_ORIGIN:http://localhost:5173}
